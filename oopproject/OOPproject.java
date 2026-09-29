@@ -11,25 +11,13 @@ import javax.swing.SwingUtilities;
  *
  * @author Ard Al Jood
  */
-public class OOPproject {
+public class HotelManagemen {
 
     /**
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-//        Scanner sc = new Scanner (System.in);
-//       person p = new person();
-//       p.identity();
-//       if (p.getChoice().equals("customer")){
-//      room ro = new room();
-//        ro.chooseRoom();
-//    
-//    RoomsMap rm = new RoomsMap ();
-//    
-//SwingUtilities.invokeLater(() -> {
-//        OOPProjectGUI gui = new OOPProjectGUI();
-//        gui.setVisible(true);
-//    });
+
 SwingUtilities.invokeLater(() -> {
         OOPProjectGUI gui = new OOPProjectGUI();
         gui.setVisible(true);
